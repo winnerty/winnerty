@@ -12,10 +12,10 @@
 ## 🧰 Tech Stack
 
 ### Languages & Frameworks
-<img src="https://skillicons.dev/icons?i=java,cpp,python,cs,js,html,css,spring,flask,django,dotnet,react" />
+<img src="https://skillicons.dev/icons?i=java,cpp,python,cs,js,html,css,spring,flask,django,dotnet,nodejs,react" />
 
 ### Build, Mobile & Tools
-<img src="https://skillicons.dev/icons?i=maven,androidstudio,gradle,git,docker,postman,jira,trello" />
+<img src="https://skillicons.dev/icons?i=maven,androidstudio,gradle,git,linux,docker,postman" />
 
 ### Databases & Cloud
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,aws,azure" />
