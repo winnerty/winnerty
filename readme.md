@@ -4,7 +4,7 @@
 
 |   | Contact |
 |---|---------|
-| <img src="https://skillicons.dev/icons?i=gmail" height="30" /> | [timofey.karpeev@epita.fr](mailto:timofey.karpeev@epita.fr) |
+| <img src="https://skillicons.dev/icons?i=gmail" height="30" /> | [ti.karpeev@gmail.com](mailto:ti.karpeev@gmail.com) |
 | <img src="https://skillicons.dev/icons?i=linkedin" height="30" /> | [Timofey Karpeev](https://www.linkedin.com/in/timofey-karpeev)
 
 ---
