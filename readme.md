@@ -1,4 +1,4 @@
-# Computer Science student in EPITA Paris
+# Computer Science student in Paris
 
 ## 📫 Contact Me
 
@@ -24,5 +24,3 @@
 
 ## Stats
 ![Top Langs](https://stats-rouge-pi.vercel.app/api/top-langs/?username=winnerty&layout=compact)
-
-![GH stats](https://stats-rouge-pi.vercel.app/api/?username=winnerty&hide=issues)
